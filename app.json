@@ -1,17 +1,25 @@
 {
   "expo": {
-    "name": "rupkotha-mobile",
-    "slug": "rupkotha-mobile",
+    "name": "Rupkotha Weddings",
+    "slug": "rupkotha-weddings",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
+    "scheme": "rupkotha",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#7B1E3C"
+    },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.rupkotha.weddings"
     },
     "android": {
+      "package": "com.rupkotha.weddings",
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
+        "backgroundColor": "#7B1E3C",
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
@@ -19,6 +27,10 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "plugins": ["expo-router", "expo-status-bar", "expo-secure-store"],
+    "experiments": {
+      "typedRoutes": true
     }
   }
 }
