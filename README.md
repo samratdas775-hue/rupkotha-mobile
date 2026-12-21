@@ -26,7 +26,7 @@ npx expo start
 - `npx expo lint` and `npx tsc --noEmit` both pass
 
 The API base URL defaults to
-`https://rupkotha-weddings-production.up.railway.app`. Override it with
+`https://rupkotha-weddings.up.railway.app`. Override it with
 `EXPO_PUBLIC_API_URL` if you run the backend elsewhere.
 
 ## Build an Android APK / AAB (no Android Studio needed)

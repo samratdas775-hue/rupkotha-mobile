@@ -3,7 +3,7 @@ import { getItem, removeItem, setItem } from "./storage";
 
 const FALLBACK_API =
   process.env.EXPO_PUBLIC_API_URL ??
-  "https://rupkotha-weddings-production.up.railway.app";
+  "https://rupkotha-weddings.up.railway.app";
 export const API_URL =
   (Constants.expoConfig?.extra as { apiUrl?: string } | undefined)?.apiUrl ??
   FALLBACK_API;

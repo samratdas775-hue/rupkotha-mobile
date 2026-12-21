@@ -7,7 +7,7 @@
     "base": {
       "node": "22.13.1",
       "env": {
-        "EXPO_PUBLIC_API_URL": "https://rupkotha-weddings-production.up.railway.app"
+        "EXPO_PUBLIC_API_URL": "https://rupkotha-weddings.up.railway.app"
       }
     },
     "development": {
