@@ -39,7 +39,7 @@ export function Button({
 }: {
   title: string;
   onPress?: () => void;
-  variant?: "primary" | "gold" | "outline" | "blue";
+  variant?: "primary" | "gold" | "outline" | "light" | "blue";
   disabled?: boolean;
   style?: StyleProp<ViewStyle>;
 }) {
@@ -57,6 +57,11 @@ export function Button({
           borderWidth: 1.5,
           borderColor: colors.maroon,
         },
+        variant === "light" && {
+          backgroundColor: "rgba(255,255,255,0.12)",
+          borderWidth: 1.5,
+          borderColor: "rgba(255,255,255,0.65)",
+        },
         disabled && { opacity: 0.5 },
         style,
       ]}
@@ -66,6 +71,7 @@ export function Button({
           styles.buttonText,
           variant === "gold" && { color: colors.ink },
           variant === "outline" && { color: colors.maroon },
+          variant === "light" && { color: "#fff" },
         ]}
       >
         {title}
